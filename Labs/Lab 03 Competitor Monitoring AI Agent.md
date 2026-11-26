@@ -8,7 +8,7 @@ This lab showcases the integration of multi-modal LLMs and low-code orchestratio
 
   <b>View DEMO Stages & Node Execution Walkthough:</b> [HERE](https://youtu.be/gi0bSrUmX9E)
 
-  <b> View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Competitor%20Monitoring%20AI%20Agent.json)
+  <b> View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/competitor-monitoring-ai-agent.json)
 
   <b> View Competitor Analysis Report</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%203/Competitor%20Analysis%20Report%20-%20Area%20Rugs.pdf)
 

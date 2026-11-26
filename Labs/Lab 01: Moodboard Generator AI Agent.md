@@ -39,7 +39,7 @@ This lab serves as your first step toward becoming a "flow programmer," helping 
 
 <b>View DEMO:</b> [HERE](https://youtu.be/hCA3ZIhQVc8)
 
-<b> View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%201/Hello%20World.json)
+<b> View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%201/hello-world.json)
 
 <h1></h1>
 
@@ -68,7 +68,7 @@ The lab is structured as a logical flow, beginning with a Schedule Trigger to de
 
 <b>View DEMO:</b> [HERE](https://youtu.be/FcLEMod7w-M)
 
-<b> View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%201/My%20First%20AI%20Agent%20with%20N8N.json)
+<b> View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%201/my-first-ai-agent-with-n8n.json)
 
 
 <h1></h1>
@@ -161,9 +161,9 @@ The system is built on a 4-step pipeline designed for precision and stability:
 
 <b>View DEMO (Part 2: Workflow in action):</b> [HERE](https://youtu.be/d6nro9oYpK4)
 
-<b>View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%201/Moodboard%20Agent.json)
+<b>View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%201/moodboard-agent.json)
 
-<b> View N8N Workflow (JSON): [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Moodboard%20Agent%20N8N%20Workflow.json)
+<b> View N8N Workflow (JSON): [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/moodboard-agent-n8n-workflow.json)
 
 <h1></h1>
 

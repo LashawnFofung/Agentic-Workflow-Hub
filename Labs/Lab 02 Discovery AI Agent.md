@@ -10,7 +10,7 @@ Developed an autonomous AI agent pipeline designed to bridge the gap between raw
 
   <b>View DEMO 2 - Detailed Node Execution Walkthorugh: </b> [HERE](https://youtu.be/JWo-M8jyzRA)
 
-  <b> View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Market%20Trend%20Discovery%20Agent.json)
+  <b> View JSON:</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/market-trend-discovery-agent.json)
 
   <b> View Shag Rug Trend Report</b> [HERE](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%202/Shag%20Rug%20Trend%20Report.pdf)
 

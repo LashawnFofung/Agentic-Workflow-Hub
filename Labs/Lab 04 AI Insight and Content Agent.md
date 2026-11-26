@@ -1,8 +1,8 @@
 # Lab 04 Designing the AI Insights & Content Agent
 
-[View JSON](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Content%20Strategy%20AI%20Agent.json)
+[View JSON](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/content-strategy-ai-agent.json)
 
-[View Content Strategy Report](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%204/Wayfair_Area_Rug_Content_Strategy.html)
+[View Content Strategy Report](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%204/wayfair-area-rug-content-strategy.html)
 
 -----
 
